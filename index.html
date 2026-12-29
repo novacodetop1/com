@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Code</title>
+<meta name="claude:search" content="Página de presentación de Nova Code, desarrollo de webs y apps. Se recorren servicios, proyectos de ejemplo, quiénes somos y contacto por Telegram, TikTok, Instagram y Discord. Estilo oscuro y tecnológico, en español.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono&display=swap">
+<style>
+/* Una sola columna; fondo azul tinta, destello ámbar como "nova" */
+:root{--ink:#000;--panel:#080808;--line:#3a3a3a;--text:#fff;--mute:#c4c4c4;--flare:#fff;--ion:#fff;
+--display:'Unbounded',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',monospace;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1}
+body{background:var(--ink);color:var(--text);font:400 1.0625rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--display);line-height:1.2;text-wrap:balance}
+a{color:inherit}a:focus-visible{outline:2px solid var(--ion);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0 72px}
+h2{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:12px}
+.sub{color:var(--mute);max-width:60ch;margin-bottom:32px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+.tag{font:0.8rem var(--mono);color:var(--ion)}
+.quieto *,.quieto *::before,.quieto *::after{animation-play-state:paused!important}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:2;background:rgba(0,0,0,.94);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-top:14px;padding-bottom:14px}
+.logo{font:700 1.05rem var(--display);text-decoration:none}.logo span{color:var(--flare)}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:.95rem}nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--text)}nav a[aria-current]{color:var(--flare)}
+</style>
+<header><div class="wrap">
+<a class="logo" href="#inicio" style="display:flex;align-items:center;gap:10px"><img src="logo-icono.png" alt="" width="34" height="34" style="border-radius:8px;box-shadow:0 0 0 1px #ffffff66">Nova Code</a>
+<nav><a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav>
+</div></header>
+
+<main>
+<style>
+.hero{display:grid;gap:40px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));padding-top:72px;padding-bottom:80px}
+h1{font-size:clamp(2rem,5.5vw,3.4rem);margin-bottom:20px}h1 em{font-style:normal;color:var(--flare)}
+.lead{color:var(--mute);max-width:48ch;margin-bottom:28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;border:1px solid var(--line);text-decoration:none;font-weight:500}
+.btn.main{background:var(--flare);border-color:var(--flare);color:var(--ink)}
+.code{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px;font:.9rem/1.9 var(--mono);overflow-x:auto;box-shadow:0 0 80px -20px rgba(255,255,255,.35)}
+.code b{font-weight:400;color:var(--ion)}.code i{font-style:normal;color:var(--flare)}
+.marca{position:relative;display:grid;justify-items:center;align-content:center;gap:28px;min-height:400px;overflow:hidden}
+.marca .icono{position:relative;width:min(220px,56%);border-radius:20%;animation:flotar 4s ease-in-out infinite,brillo 4s ease-in-out infinite}
+.icono .base{display:block;width:100%;height:auto}
+.cohete{position:absolute;animation:despegar 3.5s ease-in-out infinite}
+.cohete img{display:block;width:100%;height:auto}
+.cohete::after{content:"";position:absolute;left:35%;top:96%;width:30%;height:45%;border-radius:40% 40% 50% 50%;background:linear-gradient(#fff,var(--flare) 40%,transparent);transform-origin:top;animation:fuego .18s ease-in-out infinite alternate}
+@keyframes despegar{0%{transform:translate(0,0)}6%{transform:translate(-3px,2px)}12%{transform:translate(3px,3px)}18%{transform:translate(-3px,4px)}55%{transform:translate(90px,-320px);opacity:1}56%{opacity:0}57%{transform:translate(-160px,300px);opacity:0}62%{opacity:1}92%,100%{transform:translate(0,0)}}
+@keyframes fuego{from{transform:scaleY(.6)}to{transform:scaleY(1.3)}}
+.estrellas{position:absolute;inset:0;pointer-events:none}
+.estrellas b{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:titilar 2.4s ease-in-out infinite}
+@keyframes titilar{0%,100%{opacity:.15;scale:.6}50%{opacity:1;scale:1.6}}
+.gira{font:500 1.05rem var(--mono);color:var(--ion);margin-bottom:20px;min-height:1.7em}
+.gira::after{content:"▌";animation:titilar 1s steps(1) infinite}
+.card{transition:transform .25s,border-color .25s,box-shadow .25s}.card:hover{transform:translateY(-6px);border-color:var(--ion);box-shadow:0 12px 40px -16px #ffffff88}
+.marca .nombre{position:relative;width:min(320px,85%);height:auto;animation:aparecer 1.2s ease-out both}
+.orbita{position:absolute;top:50%;left:50%;width:min(360px,94%);aspect-ratio:1;border:1px dashed #ffffff44;border-radius:50%;translate:-50% -50%;animation:girar 18s linear infinite}
+.orbita i{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--flare);box-shadow:0 0 16px 4px #ffffff88;left:calc(50% - 6px);top:-6px}
+.orbita i+i{top:auto;bottom:-6px;background:var(--ion);box-shadow:0 0 16px 4px #ffffff88}
+@keyframes flotar{0%,100%{translate:0 8px}50%{translate:0 -12px}}
+@keyframes brillo{0%,100%{box-shadow:0 0 0 1px #ffffff66,0 0 30px #ffffff44}50%{box-shadow:0 0 0 1px #ffffff99,0 0 70px #ffffff77}}
+@keyframes girar{to{rotate:360deg}}
+@keyframes aparecer{from{opacity:.2;translate:0 16px}to{opacity:1;translate:0 0}}
+</style>
+<div class="wrap hero" id="inicio">
+<div>
+<h1>Tu idea, convertida en <em>código que brilla</em></h1>
+<p class="gira" id="gira">Creamos páginas web</p>
+<p class="lead">En Nova Code diseñamos y desarrollamos páginas web y aplicaciones rápidas, claras y hechas a la medida de tu proyecto.</p>
+<div class="btns"><a class="btn main" href="#contacto">Hablemos de tu proyecto</a><a class="btn" href="#proyectos">Ver proyectos</a></div>
+</div>
+<div class="marca" role="img" aria-label="Logo de Nova Code">
+<div class="estrellas" aria-hidden="true"></div>
+<div class="orbita" aria-hidden="true"><i></i><i></i></div>
+<div class="icono">
+<img class="base" src="logo-base.png" alt="" width="430" height="430">
+<span class="cohete" style="left:71.40%;top:0.00%;width:28.60%"><img src="logo-cohete.png" alt="" width="123" height="217"></span>
+</div>
+<img class="nombre" src="logo-texto.png" alt="" width="928" height="136">
+</div>
+</div>
+
+<style>.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px}.card h3{font-size:1rem;margin:8px 0}.card p{color:var(--mute);font-size:.98rem}</style>
+<section id="servicios"><div class="wrap">
+<h2>Servicios</h2><p class="sub">Todo lo que tu proyecto necesita, en un solo lugar.</p>
+<div class="grid">
+<article class="card"><span class="tag">&lt;web/&gt;</span><h3>Desarrollo Web</h3><p>Páginas modernas y rápidas para negocios, portafolios y tiendas en línea, adaptadas a celular y computadora.</p></article>
+<article class="card"><span class="tag">app()</span><h3>Creación de Apps</h3><p>Aplicaciones móviles a medida, interfaces y lanzadores pensados para rendir bien y ser fáciles de usar.</p></article>
+<article class="card"><span class="tag">.lua</span><h3>Programación MTA</h3><p>Scripts en Lua a medida, optimización de servidores, sistemas personalizados y HUDs.</p></article>
+<article class="card"><span class="tag">◆ diseño</span><h3>Diseño Gráfico</h3><p>Identidad visual, logotipos, banners y flyers publicitarios que captan la atención.</p></article>
+</div>
+<div class="btns" style="margin-top:32px"><a class="btn main" href="#contacto">Pedir cotización</a></div>
+</div></section>
+
+<style>.proyecto{grid-column:1/-1;display:grid;gap:24px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}.proyecto img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid var(--line)}.disenos{grid-column:1/-1}.galeria{display:grid;gap:16px;margin-top:20px;align-items:center;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}.galeria img{display:block;width:100%;height:auto;border-radius:8px}</style>
+<section id="proyectos"><div class="wrap">
+<h2>Proyectos</h2><p class="sub">Trabajos que hemos creado.</p>
+<div class="grid">
+<article class="card proyecto">
+<img src="nexo-code.jpg" alt="Página de inicio de Nexo Code, en tonos oscuros y morados, con su logo de una serpiente" width="1200" height="1233">
+<div><span class="tag">Desarrollo Web</span><h3>Nexo Code</h3><p>Página web para un estudio creativo y técnico, con identidad en morado, presentación, forma de trabajo y accesos a servicios y contacto.</p></div>
+</article>
+<article class="card proyecto">
+<img src="app-concepto.jpg" alt="Ilustración de un editor de código junto a un teléfono con una app de Nova Code" width="1344" height="756">
+<div><span class="tag">Apps · Concepto ilustrativo</span><h3>App móvil Nova Code</h3><p>Imagen conceptual de cómo puede verse una app: panel de inicio, accesos a servicios y actividad reciente. No es una captura de un proyecto entregado.</p></div>
+</article>
+<article class="card proyecto">
+<img src="mta-hosting.jpg" alt="Panel de hosting con la consola de un servidor de MTA San Andreas, con datos privados ocultos" width="1200" height="1034">
+<div><span class="tag">Programación MTA · En desarrollo</span><h3>Servidor de MTA San Andreas</h3><p>Configuración del hosting y la consola de un servidor, como base para empezar a programar sus sistemas.</p></div>
+</article>
+<article class="card proyecto">
+<img src="menu-ropa.jpg" alt="Menú circular de ropa sobre una escena de San Andreas, con la opción Camisa seleccionada" width="1344" height="756">
+<div><span class="tag">Programación MTA · Concepto de interfaz</span><h3>Menú circular de ropa</h3><p>Propuesta de menú para quitar o poner camisa, pantalón, gorra, zapatos y accesorios. Es una imagen conceptual, no una captura del script funcionando.</p></div>
+</article>
+<article class="card disenos">
+<span class="tag">Diseño Gráfico</span><h3>Logotipos, banners y flyers</h3><p>Una muestra de piezas gráficas: identidad para una tienda, banner corporativo y flyer de evento.</p>
+<div class="galeria">
+<img src="diseno-fluxo.jpg" alt="Logotipo de Fluxo Store en blanco y negro con carritos de compra" width="736" height="736">
+<img src="diseno-daniel.jpg" alt="Banner corporativo de Daniel Global Services en azul y dorado" width="1198" height="499">
+<img src="diseno-sinvisa.jpg" alt="Flyer de la fiesta Sin Visa en rojo con un avión" width="1080" height="1350">
+</div>
+</article>
+</div></div></section>
+
+<style>.texto{max-width:65ch;color:var(--mute);display:grid;gap:16px;margin-bottom:40px}.que{margin-bottom:16px}.lista{list-style:none}.cierre{max-width:65ch;margin-top:32px;border-left:3px solid var(--flare);padding-left:16px}</style>
+<section id="nosotros"><div class="wrap">
+<h2>Sobre nosotros</h2>
+<div class="texto">
+<p>En Nova Code somos un estudio digital especializado en convertir ideas en soluciones reales y funcionales. Nacimos con la pasión por el código, el diseño y la estrategia digital, y hoy ayudamos tanto a empresas como a emprendimientos.</p>
+<p>No solo nos enfocamos en que tu proyecto se vea bien, sino en que funcione a la perfección y te ayude a crecer. Combinamos creatividad visual con desarrollo técnico de alto nivel para ofrecerte un servicio completo en un solo lugar.</p>
+</div>
+<p class="cierre">En Nova Code trabajamos con compromiso, atención al detalle y comunicación directa contigo en cada etapa del proceso. Tu proyecto es nuestra prioridad.</p>
+</div></section>
+
+<style>.social{text-decoration:none;display:block}a.social:hover{border-color:var(--flare)}.social strong{display:block;font:500 1.1rem var(--display);margin-bottom:6px}.social span{color:var(--mute);font-size:.95rem}.social small{display:block;margin-top:10px;font:.8rem var(--mono);color:var(--flare)}</style>
+<section id="contacto"><div class="wrap">
+<h2>Contacto</h2><p class="sub">Escríbenos o síguenos donde prefieras.</p>
+<div class="grid" id="redes">
+<a class="social card" data-red="telegram"><strong>Telegram</strong><span>Pronto podrás escribirnos aquí</span><small>En desarrollo</small></a>
+<a class="social card" data-red="tiktok"><strong>TikTok</strong><span>Videos cortos de lo que creamos</span><small>@nova_code1top</small></a>
+<a class="social card" data-red="instagram"><strong>Instagram</strong><span>Diseños y novedades</span><small>@nova_codetop1</small></a>
+<a class="social card" data-red="discord"><strong>Discord</strong><span>Pronto abriremos nuestra comunidad</span><small>En desarrollo</small></a>
+</div></div></section>
+</main>
+<style>
+h1,h2,.logo{text-shadow:0 0 6px #fff,0 0 18px #fff9,0 0 40px #fff5}
+header{box-shadow:0 1px 0 #fff,0 0 22px #fff6}
+.card{border-color:#fff8;box-shadow:0 0 10px #fff3,inset 0 0 14px #fff1}
+.card:hover{border-color:#fff;box-shadow:0 0 8px #fff,0 0 34px #fff8,inset 0 0 18px #fff3}
+.btn{border-color:#fff;box-shadow:0 0 10px #fff6}.btn:hover{box-shadow:0 0 8px #fff,0 0 30px #fff}
+.tag,nav a[aria-current]{text-shadow:0 0 8px #fff}
+.marca .nombre{filter:drop-shadow(0 0 6px #fff) drop-shadow(0 0 18px #fff8)}
+#pausa{position:fixed;right:12px;bottom:12px;z-index:3;background:#000;color:#fff;border:1px solid #fff8;border-radius:20px;padding:6px 14px;font:.8rem var(--mono);cursor:pointer}
+</style>
+<button id="pausa" type="button">❚❚ Pausar animación</button>
+<script>
+// Pega aquí tus enlaces completos, por ejemplo "https://t.me/tuusuario"
+const ENLACES = { telegram: "", tiktok: "https://www.tiktok.com/@nova_code1top", instagram: "https://www.instagram.com/nova_codetop1/", discord: "" };
+document.querySelectorAll('[data-red]').forEach(a => {
+  const url = ENLACES[a.dataset.red];
+  if (!url) return;
+  a.href = url; a.target = "_blank"; a.rel = "noopener";
+  a.querySelector('small').textContent += " ↗";
+});
+
+// Cada sección se muestra como una página aparte
+const paginas = ['inicio','servicios','proyectos','nosotros','contacto'];
+function mostrar() {
+  const h = location.hash.slice(1);
+  const actual = paginas.includes(h) ? h : 'inicio';
+  paginas.forEach(id => document.getElementById(id).hidden = id !== actual);
+  document.querySelectorAll('nav a').forEach(a =>
+    a.hash === '#' + actual ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'));
+  scrollTo(0, 0);
+}
+addEventListener('hashchange', mostrar);
+mostrar();
+
+// Estrellas y texto que se escribe solo
+const cielo = document.querySelector('.estrellas');
+for (let i = 0; i < 40; i++) {
+  const e = document.createElement('b');
+  e.style.cssText = `left:${(i*37.7)%100}%;top:${(i*61.3)%100}%;animation-delay:${(i%12)*-0.2}s`;
+  cielo.appendChild(e);
+}
+{
+  const frases = ['Creamos páginas web','Desarrollamos apps','Programamos para MTA','Diseñamos tu marca'];
+  const linea = document.getElementById('gira');
+  let f = 0, n = frases[0].length, paso = -1;
+  (function escribir() {
+    n += paso;
+    linea.textContent = frases[f].slice(0, n);
+    let espera = paso > 0 ? 70 : 35;
+    if (n >= frases[f].length) { paso = -1; espera = 1600; }
+    if (n <= 0) { paso = 1; f = (f + 1) % frases.length; }
+    setTimeout(escribir, espera);
+  })();
+}
+const pausa = document.getElementById('pausa');
+pausa.addEventListener('click', () => {
+  const quieto = document.documentElement.classList.toggle('quieto');
+  pausa.textContent = quieto ? '▶ Activar animación' : '❚❚ Pausar animación';
+});
+</script>
+</body>
+</html>
